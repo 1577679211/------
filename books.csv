@@ -1,0 +1,311 @@
+B001,Java for Beginners Vol.2,Alice Smith,2017,Pearson,2,0,Algorithms
+B002,Operating Systems Vol.4,Eve Brown,2006,Pearson,8,8,Databases
+B003,Advanced C++ Vol.3,Alice Smith,2022,McGraw-Hill,10,5,Networking
+B004,Operating Systems Vol.5,Eve Brown,2017,O'Reilly,6,5,Software Engineering
+B005,Web Development Vol.5,Eve Brown,2005,O'Reilly,1,0,Databases
+B006,Java for Beginners Vol.1,David Wilson,2010,O'Reilly,7,5,Databases
+B007,Software Testing Vol.4,Eve Brown,2019,Pearson,10,8,Databases
+B008,Advanced C++ Vol.1,Eve Brown,2006,O'Reilly,5,4,Algorithms
+B009,Software Testing Vol.1,Carol Davis,2023,MIT Press,9,6,Software Engineering
+B010,Web Development Vol.4,Bob Johnson,2004,Pearson,3,3,Databases
+B011,Advanced C++ Vol.1,Bob Johnson,2001,McGraw-Hill,7,1,Networking
+B012,Networks Explained Vol.1,Bob Johnson,2017,MIT Press,1,0,Programming
+B013,Advanced C++ Vol.5,Bob Johnson,2014,O'Reilly,4,0,Algorithms
+B014,Operating Systems Vol.2,David Wilson,2007,McGraw-Hill,10,9,Programming
+B015,Web Development Vol.2,David Wilson,2005,MIT Press,8,2,Networking
+B016,Java for Beginners Vol.4,Carol Davis,2024,MIT Press,5,1,Software Engineering
+B017,Operating Systems Vol.3,Carol Davis,2011,McGraw-Hill,9,4,Databases
+B018,Algorithms Unlocked Vol.1,Carol Davis,2019,Springer,6,5,Software Engineering
+B019,Database Design Vol.1,Eve Brown,2016,Springer,8,2,Programming
+B020,Software Testing Vol.1,Bob Johnson,2007,Springer,5,3,AI
+B021,Python Basics Vol.1,Alice Smith,2011,O'Reilly,6,2,Networking
+B022,Database Design Vol.4,Alice Smith,2007,Springer,7,2,Software Engineering
+B023,Software Testing Vol.3,David Wilson,2012,O'Reilly,8,3,Networking
+B024,Advanced C++ Vol.1,Eve Brown,2014,O'Reilly,5,4,Software Engineering
+B025,Algorithms Unlocked Vol.4,Carol Davis,2023,Pearson,2,2,AI
+B026,Networks Explained Vol.1,Bob Johnson,2014,Springer,7,7,Networking
+B027,Software Testing Vol.3,Carol Davis,2006,O'Reilly,10,4,Software Engineering
+B028,Algorithms Unlocked Vol.1,David Wilson,2021,MIT Press,5,3,Algorithms
+B029,Java for Beginners Vol.4,Carol Davis,2024,Springer,8,3,Networking
+B030,AI Fundamentals Vol.2,Eve Brown,2016,MIT Press,10,5,Algorithms
+B031,Database Design Vol.4,David Wilson,2002,McGraw-Hill,1,0,Databases
+B032,Algorithms Unlocked Vol.5,Eve Brown,2020,MIT Press,7,5,Software Engineering
+B033,Software Testing Vol.2,Bob Johnson,2012,Pearson,5,0,Software Engineering
+B034,Data Structures in Depth Vol.4,David Wilson,2000,O'Reilly,9,9,Networking
+B035,Networks Explained Vol.3,Bob Johnson,2004,Springer,3,2,Algorithms
+B036,Algorithms Unlocked Vol.5,Carol Davis,2012,O'Reilly,6,0,Databases
+B037,Algorithms Unlocked Vol.3,Alice Smith,2010,MIT Press,7,3,Networking
+B038,AI Fundamentals Vol.2,Alice Smith,2014,O'Reilly,7,0,Networking
+B039,Python Basics Vol.4,Carol Davis,2021,MIT Press,8,5,AI
+B040,Algorithms Unlocked Vol.1,Carol Davis,2017,MIT Press,6,3,Software Engineering
+B041,Networks Explained Vol.2,Bob Johnson,2001,O'Reilly,10,1,Software Engineering
+B042,Python Basics Vol.4,Alice Smith,2016,McGraw-Hill,4,2,Databases
+B043,Operating Systems Vol.5,Eve Brown,2007,Pearson,9,1,Databases
+B044,Networks Explained Vol.4,Bob Johnson,2021,Pearson,9,9,Programming
+B045,AI Fundamentals Vol.4,Carol Davis,2021,MIT Press,9,3,AI
+B046,Database Design Vol.2,Eve Brown,2006,McGraw-Hill,3,2,AI
+B047,Java for Beginners Vol.5,Alice Smith,2006,MIT Press,4,0,Networking
+B048,AI Fundamentals Vol.4,Eve Brown,2020,McGraw-Hill,3,1,Algorithms
+B049,Data Structures in Depth Vol.4,David Wilson,2003,O'Reilly,7,2,AI
+B050,Algorithms Unlocked Vol.3,David Wilson,2009,McGraw-Hill,4,1,Databases
+B051,Software Testing Vol.3,Alice Smith,2008,Springer,6,0,Algorithms
+B052,Database Design Vol.5,Carol Davis,2005,O'Reilly,1,1,Algorithms
+B053,Algorithms Unlocked Vol.5,Alice Smith,2012,Pearson,7,4,Software Engineering
+B054,Algorithms Unlocked Vol.5,David Wilson,2019,O'Reilly,1,1,Programming
+B055,Networks Explained Vol.5,Bob Johnson,2013,MIT Press,6,1,Programming
+B056,AI Fundamentals Vol.4,Carol Davis,2006,MIT Press,3,0,Networking
+B057,Database Design Vol.5,Carol Davis,2001,Pearson,7,1,Databases
+B058,Software Testing Vol.4,Alice Smith,2004,Springer,5,1,Software Engineering
+B059,Data Structures in Depth Vol.4,Bob Johnson,2014,Springer,4,1,AI
+B060,Networks Explained Vol.5,Bob Johnson,2012,Pearson,8,1,Databases
+B061,Networks Explained Vol.3,Bob Johnson,2021,MIT Press,7,3,Software Engineering
+B062,Web Development Vol.3,Alice Smith,2010,McGraw-Hill,5,1,Networking
+B063,Python Basics Vol.3,Bob Johnson,2010,Springer,7,4,Programming
+B064,Java for Beginners Vol.4,Carol Davis,2004,Springer,7,0,Networking
+B065,Web Development Vol.4,Bob Johnson,2002,O'Reilly,8,2,Algorithms
+B066,Software Testing Vol.1,David Wilson,2002,Springer,5,1,Software Engineering
+B067,Networks Explained Vol.5,Bob Johnson,2000,McGraw-Hill,1,1,Databases
+B068,Advanced C++ Vol.2,Carol Davis,2010,McGraw-Hill,6,3,Networking
+B069,Software Testing Vol.3,Alice Smith,2005,Springer,2,2,Networking
+B070,Data Structures in Depth Vol.1,Alice Smith,2005,Springer,3,1,Databases
+B071,Python Basics Vol.2,Bob Johnson,2011,McGraw-Hill,2,1,Programming
+B072,AI Fundamentals Vol.2,Bob Johnson,2020,Pearson,5,5,AI
+B073,Database Design Vol.4,Alice Smith,2014,McGraw-Hill,4,3,Algorithms
+B074,Database Design Vol.2,Carol Davis,2018,McGraw-Hill,7,3,Databases
+B075,Python Basics Vol.2,Eve Brown,2021,O'Reilly,3,1,Algorithms
+B076,Java for Beginners Vol.4,Alice Smith,2019,Springer,5,3,AI
+B077,Operating Systems Vol.5,Carol Davis,2013,MIT Press,10,8,Networking
+B078,Database Design Vol.4,Eve Brown,2017,Springer,8,2,Databases
+B079,Data Structures in Depth Vol.5,Eve Brown,2002,McGraw-Hill,5,1,Software Engineering
+B080,Web Development Vol.4,Bob Johnson,2018,MIT Press,1,0,Networking
+B081,Database Design Vol.2,Eve Brown,2020,MIT Press,4,0,Networking
+B082,Database Design Vol.2,Eve Brown,2017,Pearson,3,1,Programming
+B083,Advanced C++ Vol.5,Alice Smith,2005,Pearson,9,7,Networking
+B084,Software Testing Vol.4,Carol Davis,2009,O'Reilly,4,0,AI
+B085,Java for Beginners Vol.4,Bob Johnson,2016,Pearson,10,9,Databases
+B086,Data Structures in Depth Vol.1,Eve Brown,2014,Pearson,5,1,Programming
+B087,Database Design Vol.1,Carol Davis,2014,Springer,2,0,Databases
+B088,Networks Explained Vol.2,Bob Johnson,2019,Pearson,1,0,Algorithms
+B089,Networks Explained Vol.5,Alice Smith,2023,Springer,10,8,AI
+B090,Networks Explained Vol.2,David Wilson,2004,Springer,6,5,Programming
+B091,Database Design Vol.4,Bob Johnson,2004,O'Reilly,7,6,Algorithms
+B092,Operating Systems Vol.2,Carol Davis,2007,MIT Press,4,4,AI
+B093,Advanced C++ Vol.3,Eve Brown,2021,MIT Press,10,5,Software Engineering
+B094,Networks Explained Vol.4,Bob Johnson,2009,McGraw-Hill,2,2,Software Engineering
+B095,Java for Beginners Vol.1,David Wilson,2012,O'Reilly,8,8,Software Engineering
+B096,Advanced C++ Vol.1,David Wilson,2019,McGraw-Hill,1,1,Algorithms
+B097,AI Fundamentals Vol.3,Alice Smith,2002,Pearson,9,2,Networking
+B098,Networks Explained Vol.2,Carol Davis,2015,McGraw-Hill,10,1,Software Engineering
+B099,Algorithms Unlocked Vol.3,Bob Johnson,2009,MIT Press,4,1,Programming
+B100,AI Fundamentals Vol.5,David Wilson,2003,MIT Press,7,6,Networking
+B101,Advanced C++ Vol.2,David Wilson,2011,McGraw-Hill,2,1,AI
+B102,Advanced C++ Vol.3,David Wilson,2018,O'Reilly,4,0,AI
+B103,AI Fundamentals Vol.2,Eve Brown,2024,O'Reilly,5,3,Networking
+B104,Data Structures in Depth Vol.2,Carol Davis,2015,Springer,3,1,Networking
+B105,Algorithms Unlocked Vol.4,Bob Johnson,2019,Pearson,7,2,Databases
+B106,Web Development Vol.2,Carol Davis,2019,McGraw-Hill,7,0,Software Engineering
+B107,Networks Explained Vol.3,Eve Brown,2021,Springer,1,1,Networking
+B108,Advanced C++ Vol.5,Carol Davis,2009,MIT Press,1,0,AI
+B109,Networks Explained Vol.5,Bob Johnson,2008,MIT Press,9,4,Networking
+B110,Java for Beginners Vol.2,Carol Davis,2016,MIT Press,2,2,Algorithms
+B111,Operating Systems Vol.3,Eve Brown,2000,Springer,6,1,Algorithms
+B112,Java for Beginners Vol.5,Alice Smith,2004,McGraw-Hill,10,2,Programming
+B113,Python Basics Vol.3,David Wilson,2023,Pearson,1,0,Software Engineering
+B114,Data Structures in Depth Vol.4,Carol Davis,2000,McGraw-Hill,3,0,Programming
+B115,Java for Beginners Vol.1,Alice Smith,2009,McGraw-Hill,3,1,AI
+B116,Algorithms Unlocked Vol.1,Eve Brown,2024,McGraw-Hill,7,7,Algorithms
+B117,Software Testing Vol.3,Bob Johnson,2000,MIT Press,1,0,Software Engineering
+B118,Algorithms Unlocked Vol.1,David Wilson,2013,MIT Press,9,2,Programming
+B119,AI Fundamentals Vol.2,Bob Johnson,2002,O'Reilly,6,3,Databases
+B120,Database Design Vol.5,Carol Davis,2003,O'Reilly,7,6,Algorithms
+B121,Database Design Vol.2,Carol Davis,2022,McGraw-Hill,3,2,Networking
+B122,Web Development Vol.2,David Wilson,2010,MIT Press,9,1,Algorithms
+B123,AI Fundamentals Vol.1,Eve Brown,2018,McGraw-Hill,4,2,Algorithms
+B124,Networks Explained Vol.3,Alice Smith,2016,O'Reilly,2,0,Software Engineering
+B125,Web Development Vol.4,Alice Smith,2007,Pearson,5,5,AI
+B126,Advanced C++ Vol.1,Carol Davis,2016,McGraw-Hill,9,3,AI
+B127,Networks Explained Vol.4,Carol Davis,2020,O'Reilly,1,0,Databases
+B128,Software Testing Vol.4,Bob Johnson,2000,Springer,2,1,Programming
+B129,Python Basics Vol.4,Alice Smith,2013,Springer,1,1,Databases
+B130,Data Structures in Depth Vol.4,Alice Smith,2006,Springer,4,4,Software Engineering
+B131,Networks Explained Vol.3,Eve Brown,2022,O'Reilly,6,2,Software Engineering
+B132,Algorithms Unlocked Vol.4,Alice Smith,2002,Pearson,10,3,AI
+B133,Database Design Vol.5,Carol Davis,2022,MIT Press,8,2,AI
+B134,Advanced C++ Vol.4,Alice Smith,2003,O'Reilly,10,0,AI
+B135,Database Design Vol.5,Alice Smith,2018,Springer,6,4,AI
+B136,Networks Explained Vol.3,Bob Johnson,2011,O'Reilly,4,1,Databases
+B137,Database Design Vol.5,Bob Johnson,2000,McGraw-Hill,4,1,Algorithms
+B138,Data Structures in Depth Vol.2,Carol Davis,2012,O'Reilly,1,0,Databases
+B139,Web Development Vol.2,Alice Smith,2020,O'Reilly,5,2,Networking
+B140,Database Design Vol.4,Carol Davis,2005,Pearson,3,3,Algorithms
+B141,Java for Beginners Vol.4,Alice Smith,2001,MIT Press,7,5,Software Engineering
+B142,Java for Beginners Vol.4,Alice Smith,2017,Springer,5,0,Programming
+B143,Software Testing Vol.5,Alice Smith,2023,Springer,1,0,AI
+B144,Algorithms Unlocked Vol.1,Eve Brown,2015,Pearson,2,2,Networking
+B145,Advanced C++ Vol.2,Carol Davis,2021,O'Reilly,10,8,Networking
+B146,Python Basics Vol.2,David Wilson,2020,Springer,8,3,AI
+B147,Data Structures in Depth Vol.3,David Wilson,2020,Pearson,3,0,Networking
+B148,Data Structures in Depth Vol.2,Carol Davis,2010,O'Reilly,6,6,Networking
+B149,Networks Explained Vol.4,David Wilson,2023,Springer,5,2,AI
+B150,Database Design Vol.2,Bob Johnson,2003,Springer,7,2,Networking
+B151,Database Design Vol.4,David Wilson,2011,O'Reilly,7,1,Algorithms
+B152,Python Basics Vol.1,Eve Brown,2023,Springer,7,2,Networking
+B153,Web Development Vol.4,Bob Johnson,2008,MIT Press,7,4,Algorithms
+B154,Software Testing Vol.2,David Wilson,2021,McGraw-Hill,7,3,Databases
+B155,Operating Systems Vol.2,Carol Davis,2018,Pearson,1,0,AI
+B156,Web Development Vol.4,Eve Brown,2021,McGraw-Hill,4,1,Algorithms
+B157,Software Testing Vol.5,Eve Brown,2014,Pearson,1,1,Software Engineering
+B158,Java for Beginners Vol.2,Bob Johnson,2001,Springer,7,4,Networking
+B159,Data Structures in Depth Vol.4,Bob Johnson,2016,MIT Press,1,0,Programming
+B160,Python Basics Vol.1,Alice Smith,2010,MIT Press,3,3,AI
+B161,Networks Explained Vol.1,Alice Smith,2004,O'Reilly,2,2,Databases
+B162,Networks Explained Vol.5,Alice Smith,2008,MIT Press,6,1,AI
+B163,Data Structures in Depth Vol.3,Alice Smith,2011,O'Reilly,3,2,Software Engineering
+B164,Networks Explained Vol.4,Alice Smith,2004,O'Reilly,8,7,Programming
+B165,Web Development Vol.5,Carol Davis,2008,MIT Press,3,0,AI
+B166,Database Design Vol.3,Alice Smith,2006,Springer,1,1,Databases
+B167,Software Testing Vol.2,Alice Smith,2023,Pearson,5,3,Algorithms
+B168,AI Fundamentals Vol.4,Eve Brown,2007,Springer,1,1,Algorithms
+B169,AI Fundamentals Vol.4,Carol Davis,2002,MIT Press,10,2,Algorithms
+B170,Algorithms Unlocked Vol.4,David Wilson,2024,Pearson,8,3,Networking
+B171,Operating Systems Vol.2,Bob Johnson,2001,Springer,10,6,AI
+B172,AI Fundamentals Vol.5,David Wilson,2016,Springer,10,9,Software Engineering
+B173,Data Structures in Depth Vol.2,Carol Davis,2000,O'Reilly,3,1,Algorithms
+B174,Networks Explained Vol.3,Alice Smith,2007,Springer,7,2,Networking
+B175,Algorithms Unlocked Vol.2,Bob Johnson,2005,Pearson,4,3,AI
+B176,Data Structures in Depth Vol.1,Bob Johnson,2014,McGraw-Hill,10,2,Networking
+B177,Software Testing Vol.1,Alice Smith,2012,MIT Press,7,1,Software Engineering
+B178,Advanced C++ Vol.4,Carol Davis,2014,O'Reilly,7,4,Algorithms
+B179,Web Development Vol.3,Alice Smith,2016,Pearson,2,0,Databases
+B180,Operating Systems Vol.5,Bob Johnson,2020,Pearson,3,2,Databases
+B181,Operating Systems Vol.3,Bob Johnson,2017,O'Reilly,10,3,Databases
+B182,Advanced C++ Vol.1,Carol Davis,2024,Pearson,2,1,Algorithms
+B183,Algorithms Unlocked Vol.5,David Wilson,2011,MIT Press,9,5,Programming
+B184,Algorithms Unlocked Vol.5,Eve Brown,2012,MIT Press,6,0,Software Engineering
+B185,Software Testing Vol.3,Carol Davis,2002,MIT Press,8,2,Algorithms
+B186,AI Fundamentals Vol.2,Bob Johnson,2006,McGraw-Hill,5,3,Programming
+B187,Software Testing Vol.4,Carol Davis,2014,Pearson,7,4,Databases
+B188,AI Fundamentals Vol.2,Bob Johnson,2019,McGraw-Hill,7,4,Networking
+B189,Database Design Vol.4,Alice Smith,2024,MIT Press,7,5,Software Engineering
+B190,AI Fundamentals Vol.4,Carol Davis,2017,Springer,5,2,Networking
+B191,Networks Explained Vol.1,Bob Johnson,2013,McGraw-Hill,7,7,Networking
+B192,Advanced C++ Vol.4,Alice Smith,2004,Springer,2,1,AI
+B193,Web Development Vol.3,Carol Davis,2008,O'Reilly,8,0,Software Engineering
+B194,Software Testing Vol.4,David Wilson,2024,McGraw-Hill,7,2,Databases
+B195,Software Testing Vol.1,Bob Johnson,2020,O'Reilly,1,1,Databases
+B196,Algorithms Unlocked Vol.4,Carol Davis,2014,Pearson,7,5,Software Engineering
+B197,Algorithms Unlocked Vol.3,Eve Brown,2016,MIT Press,9,3,Software Engineering
+B198,Advanced C++ Vol.4,Bob Johnson,2021,MIT Press,5,5,Databases
+B199,Python Basics Vol.2,Bob Johnson,2018,McGraw-Hill,4,2,Software Engineering
+B200,Data Structures in Depth Vol.1,David Wilson,2017,Springer,6,3,Algorithms
+B201,Java for Beginners Vol.3,David Wilson,2006,Springer,5,1,Algorithms
+B202,Networks Explained Vol.4,Carol Davis,2018,Springer,3,1,Algorithms
+B203,Advanced C++ Vol.4,Bob Johnson,2000,O'Reilly,2,0,Networking
+B204,Algorithms Unlocked Vol.4,Alice Smith,2000,Springer,10,7,Algorithms
+B205,Operating Systems Vol.2,Alice Smith,2004,McGraw-Hill,7,4,Databases
+B206,Java for Beginners Vol.3,Alice Smith,2008,O'Reilly,8,8,Networking
+B207,Python Basics Vol.4,Eve Brown,2019,Pearson,8,5,Networking
+B208,Advanced C++ Vol.1,Carol Davis,2019,O'Reilly,3,1,Databases
+B209,Database Design Vol.2,Bob Johnson,2002,McGraw-Hill,2,2,Databases
+B210,AI Fundamentals Vol.2,Alice Smith,2001,MIT Press,7,7,AI
+B211,Operating Systems Vol.4,David Wilson,2021,McGraw-Hill,9,2,Algorithms
+B212,Operating Systems Vol.4,Eve Brown,2024,McGraw-Hill,8,0,AI
+B213,Software Testing Vol.3,Alice Smith,2011,Springer,9,0,AI
+B214,Java for Beginners Vol.5,Eve Brown,2020,Pearson,3,1,Networking
+B215,AI Fundamentals Vol.1,David Wilson,2002,Springer,2,1,Databases
+B216,Database Design Vol.1,Carol Davis,2013,MIT Press,4,0,Programming
+B217,Python Basics Vol.2,David Wilson,2004,MIT Press,10,6,Algorithms
+B218,Data Structures in Depth Vol.2,Bob Johnson,2011,Pearson,4,2,Networking
+B219,AI Fundamentals Vol.2,Carol Davis,2024,McGraw-Hill,1,0,Algorithms
+B220,Web Development Vol.3,David Wilson,2020,MIT Press,9,2,Networking
+B221,Web Development Vol.1,Alice Smith,2013,Springer,9,3,Algorithms
+B222,Software Testing Vol.3,Carol Davis,2015,O'Reilly,1,0,Software Engineering
+B223,Advanced C++ Vol.3,David Wilson,2012,O'Reilly,5,3,Programming
+B224,Networks Explained Vol.1,David Wilson,2011,Pearson,8,0,Programming
+B225,Software Testing Vol.5,Carol Davis,2015,Springer,1,1,AI
+B226,AI Fundamentals Vol.3,Carol Davis,2021,Pearson,6,6,Networking
+B227,Operating Systems Vol.5,Alice Smith,2023,MIT Press,6,4,Networking
+B228,AI Fundamentals Vol.3,David Wilson,2013,Springer,3,0,Databases
+B229,Algorithms Unlocked Vol.5,Bob Johnson,2014,Springer,7,7,Software Engineering
+B230,Algorithms Unlocked Vol.5,Bob Johnson,2018,Springer,4,1,Software Engineering
+B231,AI Fundamentals Vol.2,Eve Brown,2023,McGraw-Hill,5,5,Networking
+B232,Python Basics Vol.5,Carol Davis,2004,MIT Press,7,7,Algorithms
+B233,Web Development Vol.5,Carol Davis,2008,Springer,4,3,Algorithms
+B234,Operating Systems Vol.4,Carol Davis,2023,Pearson,1,1,Databases
+B235,AI Fundamentals Vol.1,Alice Smith,2007,MIT Press,2,1,Databases
+B236,Software Testing Vol.4,David Wilson,2007,MIT Press,10,10,AI
+B237,Algorithms Unlocked Vol.1,Carol Davis,2006,MIT Press,5,0,Software Engineering
+B238,Software Testing Vol.2,Carol Davis,2024,O'Reilly,4,2,Algorithms
+B239,Operating Systems Vol.4,Carol Davis,2010,McGraw-Hill,6,3,Networking
+B240,Data Structures in Depth Vol.3,Eve Brown,2016,O'Reilly,7,2,AI
+B241,Database Design Vol.2,Carol Davis,2011,MIT Press,8,6,AI
+B242,Java for Beginners Vol.4,Carol Davis,2008,MIT Press,4,4,Databases
+B243,Software Testing Vol.2,David Wilson,2023,Pearson,5,4,Programming
+B244,Python Basics Vol.4,Carol Davis,2016,O'Reilly,7,4,Networking
+B245,Advanced C++ Vol.4,Bob Johnson,2021,Pearson,4,0,Programming
+B246,Operating Systems Vol.3,Eve Brown,2023,Springer,6,4,Networking
+B247,AI Fundamentals Vol.2,Carol Davis,2022,MIT Press,9,8,Databases
+B248,Software Testing Vol.2,Bob Johnson,2007,Pearson,3,1,Algorithms
+B249,Advanced C++ Vol.3,Eve Brown,2014,Springer,8,8,Networking
+B250,Data Structures in Depth Vol.2,Eve Brown,2015,Pearson,2,0,Algorithms
+B251,Java for Beginners Vol.4,Carol Davis,2015,McGraw-Hill,4,1,Programming
+B252,Advanced C++ Vol.1,Carol Davis,2001,O'Reilly,8,4,AI
+B253,Networks Explained Vol.2,Carol Davis,2000,MIT Press,5,1,AI
+B254,AI Fundamentals Vol.3,Carol Davis,2015,O'Reilly,3,1,Networking
+B255,Web Development Vol.2,David Wilson,2006,McGraw-Hill,7,7,Software Engineering
+B256,Networks Explained Vol.2,Carol Davis,2007,McGraw-Hill,6,1,Software Engineering
+B257,Operating Systems Vol.2,Bob Johnson,2011,O'Reilly,5,3,AI
+B258,Database Design Vol.5,Carol Davis,2000,O'Reilly,5,1,Networking
+B259,Java for Beginners Vol.3,Alice Smith,2019,MIT Press,2,1,Algorithms
+B260,Data Structures in Depth Vol.2,David Wilson,2023,McGraw-Hill,3,0,Algorithms
+B261,Operating Systems Vol.1,David Wilson,2016,Springer,8,6,Programming
+B262,AI Fundamentals Vol.1,Eve Brown,2006,O'Reilly,8,8,Algorithms
+B263,Networks Explained Vol.5,David Wilson,2015,MIT Press,9,5,Software Engineering
+B264,Networks Explained Vol.4,Carol Davis,2015,O'Reilly,4,3,Programming
+B265,Advanced C++ Vol.4,Carol Davis,2006,Pearson,2,0,AI
+B266,AI Fundamentals Vol.2,Eve Brown,2019,McGraw-Hill,1,0,Databases
+B267,Software Testing Vol.2,Bob Johnson,2012,McGraw-Hill,7,4,AI
+B268,Software Testing Vol.5,Bob Johnson,2010,Pearson,9,5,Algorithms
+B269,Algorithms Unlocked Vol.5,Alice Smith,2003,MIT Press,10,10,Databases
+B270,Data Structures in Depth Vol.4,Alice Smith,2004,O'Reilly,8,6,Networking
+B271,Algorithms Unlocked Vol.3,Carol Davis,2009,O'Reilly,3,2,AI
+B272,Algorithms Unlocked Vol.3,Carol Davis,2017,Springer,8,0,Networking
+B273,Advanced C++ Vol.2,Eve Brown,2010,Springer,4,2,Networking
+B274,AI Fundamentals Vol.2,Bob Johnson,2012,McGraw-Hill,8,8,Algorithms
+B275,Advanced C++ Vol.4,Alice Smith,2021,Springer,2,2,AI
+B276,Networks Explained Vol.2,Eve Brown,2021,O'Reilly,5,1,Databases
+B277,Advanced C++ Vol.4,Bob Johnson,2005,McGraw-Hill,9,1,Networking
+B278,Networks Explained Vol.3,Carol Davis,2018,Springer,2,2,Databases
+B279,Advanced C++ Vol.4,Alice Smith,2023,McGraw-Hill,9,3,Software Engineering
+B280,Data Structures in Depth Vol.5,David Wilson,2004,O'Reilly,4,2,Programming
+B281,Web Development Vol.1,David Wilson,2020,Pearson,1,0,Software Engineering
+B282,Software Testing Vol.1,Carol Davis,2009,Springer,5,0,AI
+B283,Data Structures in Depth Vol.1,Eve Brown,2023,Pearson,2,0,AI
+B284,Data Structures in Depth Vol.2,Eve Brown,2005,McGraw-Hill,7,0,Networking
+B285,AI Fundamentals Vol.3,Carol Davis,2013,O'Reilly,6,6,Software Engineering
+B286,Operating Systems Vol.4,Carol Davis,2019,Springer,3,1,Software Engineering
+B287,Database Design Vol.3,Eve Brown,2004,McGraw-Hill,2,0,Networking
+B288,Advanced C++ Vol.5,Bob Johnson,2023,MIT Press,2,2,Programming
+B289,Database Design Vol.3,Carol Davis,2003,O'Reilly,3,0,Databases
+B290,Networks Explained Vol.4,Bob Johnson,2024,O'Reilly,1,0,Algorithms
+B291,Software Testing Vol.3,David Wilson,2000,Springer,5,1,AI
+B292,Software Testing Vol.2,Alice Smith,2023,MIT Press,9,5,Programming
+B293,Database Design Vol.4,Bob Johnson,2010,McGraw-Hill,7,6,Software Engineering
+B294,Advanced C++ Vol.1,Carol Davis,2007,McGraw-Hill,1,1,Databases
+B295,Algorithms Unlocked Vol.1,David Wilson,2019,Pearson,10,3,Programming
+B296,Database Design Vol.4,Carol Davis,2014,MIT Press,7,5,Databases
+B297,Data Structures in Depth Vol.3,Alice Smith,2022,MIT Press,1,1,Programming
+B298,Java for Beginners Vol.5,Carol Davis,2011,Springer,3,2,Databases
+B299,Software Testing Vol.1,Bob Johnson,2003,McGraw-Hill,2,1,Programming
+B300,Algorithms Unlocked Vol.4,Carol Davis,2016,Pearson,9,3,Databases
+B1111,ww,222,333,2022,44,5,5
+1001,silang,silang,2025,2025,art,333,200
+B1002,Zadu,Silangg,SILANG,2005,art,500,300
+B1376,silangdegushi,silang,silangjituan,2021,art,500,300
+B1994,dejidegushi,silang,dejichubanshe,2015,5000,2000,100
+B1234,silangdejidegushi,silang,ganzi,2016,aet,1000,500
+B1997,dejidegushi,art,ganziribao,2013,art,5000,2000
+B231,luzhangdegushi,silang,ganzichubanshe,2015,ret,1000,500
+B1000,xiaodudegushi,silang,ganzichubanshe,2013,art,1000,400
+B3001,zadudegushi,silang,ganzichubanshe,2012,ret,1000,200
+B3002,silangaideji,siang,ganzi,2013,ret,1000,100

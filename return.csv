@@ -1,0 +1,25 @@
+BookID,StudentID,ReturnDate
+B1000,S2000,2025-05-12
+B1001,S2001,2025-05-01
+B1002,S2002,2025-04-26
+B1003,S2003,2025-05-01
+B1004,S2004,2025-04-24
+B1005,S2005,2025-05-16
+B1006,S2006,2025-04-25
+B1007,S2007,2025-05-12
+B1008,S2008,2025-04-25
+B1009,S2009,2025-04-27
+B299,alice,Software,May 23 2025
+B299,alice,Softeware,May 23 2025
+alice,alice,B298,May 23 2025
+B251,alice,java,May 23 2025
+B300,alice,,Jul 24 2025
+B298,S001,Java,Jul 29 2025
+B215,S001,AI Fundamentals Vol.1,Jul 29 2025
+Advanced C++ Vol.1,Carol Davis,S001,Advanced C++ Vol.1,Carol Davis,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,silangdegushi,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025

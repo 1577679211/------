@@ -1,0 +1,38 @@
+BookID,StudentID,BorrowDate
+B004,S003,2025-05-08
+B001,S001,2025-05-20
+B009,S003,2025-04-29
+B003,S001,2025-04-26
+B006,S001,2025-05-11
+B001,S004,2025-05-17
+B001,S001,2025-05-18
+B005,S002,2025-05-20
+B009,S002,2025-05-16
+B008,S003,2025-05-20
+B002,alice,Operating Systems Vol.4,Eve Brown,2006,Pearson,8,8,Databases,May 23 2025
+B299,alice,Software,May 23 2025
+B299,alice,Software,May 23 2025
+B299,alice,database,May 23 2025
+B299,alice,Software,May 23 2025
+B298,alice,Java,May 23 2025
+B251,alie,java,May 23 2025
+B300,S001,,Jul 24 2025
+B283,admin1,Data,Jul 29 2025
+B301,ww,ww,Jul 29 2025
+B298,S001,Java,Jul 29 2025
+B295,S001,Algorithms Unlocked Vol.1,Jul 29 2025
+B215,S001,AI Fundamentals Vol.1,Jul 29 2025
+294,B294,Advanced C++ Vol.1,Carol Davis,Jul 29 2025
+B1376,S001,silanggushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
+B1376,B1376,silangdgushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,S001,silangdegushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
+B1376,B1376,silangdegushi,Jul 29 2025
